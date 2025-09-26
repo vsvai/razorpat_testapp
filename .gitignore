@@ -1,0 +1,5 @@
+./Razorpay-testapp/node_modules
+./Razorpay-testapp/.expo
+./Razorpay-testapp/.vscode
+./Razorpay-testserver/node_modules
+./Razorpay-testserver/.vscode
